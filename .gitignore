@@ -1,0 +1,35 @@
+# ===================== PyCharm IDE 垃圾 =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/shelf/
+
+# ===================== uv / Python 虚拟环境 =====================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+
+# ===================== Python 缓存、日志、临时文件 =====================
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+*.egg-info/
+dist/
+build/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
